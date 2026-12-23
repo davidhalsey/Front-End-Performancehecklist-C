@@ -25,6 +25,7 @@ Performance is a huge subject, but it's not always a "back-end" or an "admin" to
 - [Performance Tools](#performance-tools)
 - [References](#references)
 
+## this is new version
 ## How to use?
 
 For each rule, you will have a paragraph explaining _why_ this rule is important and _how_ you can fix it. For more deep information, you should find links that will point to 🛠 tools, 📖 articles or 📹 medias that can complete the checklist.
